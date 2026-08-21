@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use TITAN-LLPS, please cite this software and the associated article."
+title: "TITAN-LLPS: C++23 analysis kernels for liquid-liquid phase separation trajectories"
+type: software
+version: 1.0.0
+date-released: 2026-08-21
+license: MIT
+repository-code: "https://github.com/hoanglinh221191/titan-llps"
+url: "https://github.com/hoanglinh221191/titan-llps"
+authors:
+  - family-names: O
+    given-names: My Na
+    affiliation: "Faculty of Applied Science, Ho Chi Minh City University of Technology, VNU-HCM"
+  - family-names: Nguyen
+    given-names: Hoang Linh
+    affiliation: "Institute of Fundamental and Applied Sciences, Duy Tan University"

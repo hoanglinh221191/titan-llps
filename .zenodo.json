@@ -1,0 +1,25 @@
+{
+  "title": "TITAN-LLPS: C++23 analysis kernels for liquid-liquid phase separation trajectories",
+  "upload_type": "software",
+  "description": "Focused C++23 LLPS trajectory-analysis kernels, tests, and manuscript plotting workflows extracted from TITAN.",
+  "creators": [
+    {
+      "name": "O, My Na",
+      "affiliation": "Faculty of Applied Science, Ho Chi Minh City University of Technology, VNU-HCM"
+    },
+    {
+      "name": "Nguyen, Hoang Linh",
+      "affiliation": "Institute of Fundamental and Applied Sciences, Duy Tan University"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "publication_date": "2026-08-21",
+  "keywords": [
+    "molecular dynamics",
+    "liquid-liquid phase separation",
+    "coarse-grained simulation",
+    "C++23",
+    "trajectory analysis"
+  ]
+}
